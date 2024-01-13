@@ -1,0 +1,1 @@
+This is a singleton that handles all SteamAudio global state. You should not interact with it directly.
