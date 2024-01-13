@@ -25,7 +25,7 @@ godot-steam-audio uses the Steam® Audio SDK. Steam® is a trademark or register
 Corporation in the United States of America and elsewhere.
 Steam® Audio, Copyright 2017 – present, Valve Corp. All rights reserved.
 
-Vespergamedev's [GDNative module](https://github.com/vespergamedev/godot_steamaudio) was helpful in guiding the development of this extension.
+Vespergamedev's [GDNative module](https://github.com/vespergamedev/godot_steamaudio) was helpful in guiding the early development of this extension.
 
 The icons for the SteamAudio nodes are from Godot, with color changes that match one of the colors in
 the Steam Deck OLED page. These are MIT-licensed, so they are Copyright (c) 2014-present Godot Engine
