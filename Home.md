@@ -1,5 +1,3 @@
-_**This wiki is in progress. Links may lead nowhere.**_
-
 [godot-steam-audio](https://github.com/stechyo/godot-steam-audio) is a Godot 4.2 extension that integrates the [steam-audio](https://valvesoftware.github.io/steam-audio/) library, allowing for immersive spatial audio effects such as occlusion and reverb.
 
 ### Features
@@ -16,7 +14,7 @@ There are more features that Valve's steam-audio library supports, and [some of 
 
 ### Getting started
 
-Check [Installation]() for how to install the extension, and [Contributing]() if you want to improve it.
+Check [[Installation]] for how to install the extension, and [[Contributing]] if you want to improve it.
 
 ### Acknowledgements
 
@@ -35,17 +33,17 @@ contributors.
 
 ### Index
 #### Getting Started
- - [Installation]()
- - [Project setup]()
+ - [[Installation]]
+ - [[Project setup]]
 #### Development
- - [Contributing]()
- - [Architecture]()
+ - [[Contributing]]
+ - [[Architecture]]
 #### API
- - [SteamAudioServer]()
- - [SteamAudioConfig]()
- - [SteamAudioListener]()
- - [SteamAudioPlayer]()
- - [SteamAudioStream]()
- - [SteamAudioStreamPlayback]()
- - [SteamAudioGeometry]()
- - [SteamAudioMaterial]()
+ - [[SteamAudioServer]]
+ - [[SteamAudioConfig]]
+ - [[SteamAudioListener]]
+ - [[SteamAudioPlayer]]
+ - [[SteamAudioStream]]
+ - [[SteamAudioStreamPlayback]]
+ - [[SteamAudioGeometry]]
+ - [[SteamAudioMaterial]]
