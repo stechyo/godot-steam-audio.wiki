@@ -9,6 +9,6 @@ This node makes [[SteamAudioServer]] tick. You must have one, and only one, inst
  - `reflection_threads` (int) - see [IPLSimulationSettings.numThreads](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings10numThreadsE)
  - `max_reflection_sources` (int) - see [IPLSimulationSettings.maxNumSources](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings13maxNumSourcesE)
  - `num_diffuse_samples` (int) - see [IPLSimulationSettings.numDiffuseSamples](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings17numDiffuseSamplesE)
- - `max_reflection_rays` (int) - overrides each source's max_reflection_rays setting, see [IPLSimulationSettings.maxNumRays](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings10maxNumRaysE)
+ - `max_reflection_rays` (int) - overrides each source's max_reflection_rays setting - see [IPLSimulationSettings.maxNumRays](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings10maxNumRaysE)
  - `max_occlusion_samples` (int) - see [IPLSimulationSettings.maxNumOcclusionSamples](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings22maxNumOcclusionSamplesE)
  - `max_ambisonics_order` (int) - see [IPLSimulationSettings.maxOrder](https://valvesoftware.github.io/steam-audio/doc/capi/simulation.html#_CPPv4N21IPLSimulationSettings8maxOrderE)
