@@ -1,0 +1,1 @@
+You do not need and **should not** assign this stream to your [[SteamAudioPlayer]], as the extension handles that for you.
