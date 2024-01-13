@@ -10,7 +10,7 @@ The extension is in a pre-alpha stage as of [v0.0.6](https://github.com/stechyo/
  - Real-time raycasted reflections (reverb)
  - Static geometry for occlusion/transmission/reflection
 
-There are more features that Valve's steam-audio library supports, and [some of them](https://github.com/stechyo/godot-steam-audio/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) are already being planned for future releases.
+There are more features that Valve's steam-audio library supports, and [some of them](https://github.com/stechyo/godot-steam-audio/issues?q=is%3Aopen+is%3Aissue+label%3Afeature) are already being planned for future releases.
 
 ### Getting started
 
