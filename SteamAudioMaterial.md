@@ -1,0 +1,1 @@
+This resource is a Godot translation of [IPLMaterial](https://valvesoftware.github.io/steam-audio/doc/capi/scene.html?highlight=iplmaterial#_CPPv411IPLMaterial).
