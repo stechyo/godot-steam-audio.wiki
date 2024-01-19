@@ -3,7 +3,7 @@
 3. Download the [latest supported release](https://github.com/ValveSoftware/steam-audio/releases/tag/v4.5.0) of steam-audio, and copy the binaries that you find in the `lib` folder for your operating system to the `addons/godot-steam-audio/bin/` folder of your project, which 
  should contain a `libgodot-steam-audio` library (.dll or .so) and a .gdextension file. Note that, since your OS is likely 64-bit, you'll want the x64 version (e.g. `windows-x64`).
 
-The release contains a demo project in the `demo` folder. Once you have the steam-audio release in the proper folder, the demo project should look like (Windows example, extrapolate to another OS):
+The release contains a demo project in the `demo` zip. Once you have the steam-audio release in the proper folder, the demo project should look like (Windows example, extrapolate to another OS):
 ```
 + addons
   + godot-steam-audio
