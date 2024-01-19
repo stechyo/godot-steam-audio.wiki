@@ -2,7 +2,7 @@
 
 ### Features
 
-The extension is in a pre-alpha stage as of [v0.0.6](https://github.com/stechyo/godot-steam-audio/releases/tag/0.0.6). This release is stable and polished enough that the next one should be v0.1.0 and going from pre-alpha to alpha. Windows and Linux are supported, and macOS probably works. Crashes should now be rare at runtime, but your usecase for the extension may not be known by the developer. If so, please [open an issue](https://github.com/stechyo/godot-steam-audio/issues/new/choose). It is genuinely appreciated. The project currently supports these features:
+The extension is in an alpha stage. Windows and Linux are supported, and macOS probably works. Crashes should now be rare at runtime, but your usecase for the extension may not be known by the developer. If so, please [open an issue](https://github.com/stechyo/godot-steam-audio/issues/new/choose). It is genuinely appreciated. The project currently supports these features:
 
  - Ambisonics
  - Distance attenuation
