@@ -8,7 +8,7 @@ The extension is in an alpha stage. Windows and Linux are supported, and macOS p
  - Distance attenuation
  - Sound occlusion and transmission
  - Real-time raycasted reflections (reverb)
- - Static geometry for occlusion/transmission/reflection
+ - Static and dynamic geometry for occlusion/transmission/reflection
 
 There are more features that Valve's steam-audio library supports, and [some of them](https://github.com/stechyo/godot-steam-audio/issues?q=is%3Aopen+is%3Aissue+label%3Afeature) are already being planned for future releases.
 
@@ -46,4 +46,5 @@ contributors.
  - [[SteamAudioStream]]
  - [[SteamAudioStreamPlayback]]
  - [[SteamAudioGeometry]]
+ - [[SteamAudioDynamicGeometry]]
  - [[SteamAudioMaterial]]
