@@ -1,4 +1,4 @@
-This node will attempt to get a mesh from its parent at `_ready()` and add it to the internal SteamAudio [scene](https://valvesoftware.github.io/steam-audio/doc/capi/scene.html#_CPPv48IPLScene). Adding a node after the game has started probably works, but it is not supported. The only configurable property in this node is its [[SteamAudioMaterial]]. If you want to move this node's transform at runtime, use `recalculate()` or consider (if you want more detailed simulation and don't mind worse performance) [[SteamAudioDynamicGeometry]].
+This node will attempt to get a mesh from its parent at `_ready()` and add it to the internal SteamAudio [scene](https://valvesoftware.github.io/steam-audio/doc/capi/scene.html#_CPPv48IPLScene). Adding a node after the game has started probably works, but it is not supported. If you want to move this node's transform at runtime, use `recalculate()` or consider (if you want more detailed simulation and don't mind worse performance) [[SteamAudioDynamicGeometry]].
 
 Properties:
  - `material` ([[SteamAudioMaterial]]) - the geometry's material.
