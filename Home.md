@@ -35,6 +35,7 @@ contributors.
 #### Getting Started
  - [[Installation]]
  - [[Project setup]]
+ - [[Importing meshes]]
 #### Development
  - [[Contributing]]
  - [[Architecture]]
