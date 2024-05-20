@@ -6,4 +6,4 @@ scons platform=<platform> target=template_release
 ```
 
 When exporting, you'll want to select the custom templates that you've downloaded/built:
-![export](https://github.com/stechyo/godot-steam-audio/assets/152741094/0d5e65bc-769b-47ff-b102-9531a7acdd6e)
+![export](https://github.com/stechyo/godot-steam-audio/assets/152741094/32b8e275-d481-40c1-94bc-20687db10155)
