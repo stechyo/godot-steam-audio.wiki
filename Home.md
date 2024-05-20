@@ -36,6 +36,7 @@ contributors.
  - [[Installation]]
  - [[Project setup]]
  - [[Importing meshes]]
+ - [[Exporting your game]]
 #### Development
  - [[Contributing]]
  - [[Architecture]]
