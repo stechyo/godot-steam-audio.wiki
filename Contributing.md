@@ -1,5 +1,6 @@
 This extension expects the steam-audio lib to be placed in `src/lib/steamaudio` in order to compile.
 Check the [Makefile](https://github.com/stechyo/godot-steam-audio/blob/master/Makefile) for an example install.
+The official steam-audio binaries (libphonon.so, phonon.dll, etc) must also be in `project/addons/godot-steam-audio/bin`.
 
 To compile a proper debug build, you'll likely want to do:
 ```bash 
